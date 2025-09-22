@@ -1,0 +1,119 @@
+:root {
+  --orange: red;
+}
+/*navbar */
+.nav_logo {
+  width: 100px;
+}
+
+.navbar {
+  text-transform: uppercase;
+  font-size: 1.2rem;
+}
+
+.nav-link {
+  color: black;
+  transition: color 0.4s;
+}
+
+.nav-link:hover {
+  color: orange;
+}
+
+/* carousel */
+/* .carousel-item {
+  max-width: calc(100vh - 80px); */
+/* } carouselin büyüme boyutunu ayarladım (bunu görmüyor) */
+
+.carousel-item img {
+  height: calc(100vh - 120px); /* Yükseklik ayarlanır */
+  object-fit: cover; /* Resim kırpılır, taşmaz */
+}
+
+.carousel-item h5 {
+  color: orange;
+  font-size: 2.5rem;
+}
+
+.carousel-item p {
+  font-weight: 600;
+  text-shadow: 3px 3px 3px black;
+}
+.carousel-item .btn {
+  margin-bottom: 2rem;
+  width: 7rem;
+}
+
+.carousel-indicators button {
+  background-color: blue !important; /* kendi rengimi istiyorsam */
+  height: 0.4rem !important;
+  margin-right: 0.5rem !important;
+}
+
+.carousel-caption {
+  bottom: 5rem;
+}
+
+/*instructors*/
+
+#instructors .card {
+  transition: transform 0.4s;
+}
+#instructors .card:hover {
+  transform: scale(1.05);
+}
+
+#instructors .socials i {
+  transition: opacity 0.4s;
+}
+#instructors .socials i:hover {
+  opacity: 0.5;
+}
+
+/*students*/
+
+#students img {
+  min-width: 200px;
+  max-width: 400px;
+}
+
+/*footer*/
+
+footer i {
+  font-size: 2rem;
+  color: white;
+  margin-right: 0.8rem;
+  transition: color 0.8s;
+}
+
+footer i:hover {
+  color: orange;
+}
+
+/*up */
+
+.btn-up {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  color: white;
+  background-color: orange;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1.3rem;
+  transition: color 0.5s;
+}
+
+.btn-up:hover {
+  color: black;
+}
+.btn-up:hover i {
+  transition: all 0.5s;
+  transform: scale(1.2);
+  font: 1.4rem;
+}
